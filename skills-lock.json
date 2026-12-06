@@ -1,0 +1,93 @@
+{
+  "skills": {
+    "21st-ai": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "2d90844c998c9886146456867e94745e2f8e7550e41f491f439bd45c2773442b",
+      "installMode": "copy",
+      "skillPath": "skills/21st-ai/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-cli-use": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "fb952c5b23baf451a9c761975749182e6c61aa536db2a6e16eb4d216b7f21785",
+      "installMode": "copy",
+      "skillPath": "skills/21st-cli-use/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-design-sync": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "772994f730253487a53347053a0a67a0ab88db333515497deec588e654add733",
+      "installMode": "copy",
+      "skillPath": "skills/21st-design-sync/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-registry": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "d9cb09e9e598fe7be7700b3e7c5fccadd67c3f36a1cdfdb75b819c4c12468010",
+      "installMode": "copy",
+      "skillPath": "skills/21st-registry/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-build": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "7aa40652b310b802ab3aaa6db88bb445849c6cc40285a119c9ed1e121ffbba54",
+      "installMode": "copy",
+      "skillPath": "skills/21st-ui-build/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-explore": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "e7694b0a4adedd3a27c7b8cd9398ea73e8c983d0728251e568afe62e35babbc6",
+      "installMode": "copy",
+      "skillPath": "skills/21st-ui-explore/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-review": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "550350ee3e4f1e59299632e9a1a785839ec22077064a1e0e4774ab185815eda0",
+      "installMode": "copy",
+      "skillPath": "skills/21st-ui-review/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "hairline-adopt": {
+      "commit": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "computedHash": "d4edc63a5894714202043b8b591ad6ef568b1f9ec4f3e8ef003d0765cf55914f",
+      "installMode": "copy",
+      "skillPath": "skills/hairline-adopt/SKILL.md",
+      "source": "lucasmarkes/hairline",
+      "sourceType": "github"
+    },
+    "hairline-create": {
+      "commit": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "computedHash": "e594dafa7ac7f2c02939ba7863b46ee4789375931bc53267dec8b2b029cea3a4",
+      "installMode": "copy",
+      "skillPath": "skills/hairline-create/SKILL.md",
+      "source": "lucasmarkes/hairline",
+      "sourceType": "github"
+    },
+    "hallmark": {
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572",
+      "installMode": "copy",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "source": "Nutlope/hallmark",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "12c312016126ccb7243fb2e8103580ffbb1e0dde",
+      "computedHash": "1b10b6d8377aca0e7699aded97530b69d2ebb45e86fe8301a3e07a6012423a4b",
+      "installMode": "copy",
+      "skillPath": "plugins/pstack/skills/unslop/SKILL.md",
+      "source": "michael-denyer/pstack-claude",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
